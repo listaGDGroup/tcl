@@ -1,1 +1,17 @@
-
+{
+    "id": 153779535,
+    "name": "raul gil",
+    "author": "UHBatataDoce",
+    "creators": ["ItzTrom","Kebab"],
+    "verifier": "ItzTrom",
+    "verification": "https://youtu.be/L8jSOGStmyc",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "Kebab",
+            "percent": 100,
+            "link": "https://youtu.be/oznOSQgUuZk",
+            "hz": "960FPS"
+        }
+    ]
+}
