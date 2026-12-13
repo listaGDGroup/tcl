@@ -6,5 +6,12 @@
     "verifier": "ItzTrom",
     "verification": "https://youtu.be/iD11hit9yIM",
     "percentToQualify": "100",
-    "records": []
+    "records": [
+        {
+            "user": "Kebab",
+            "percent": 100,
+            "link": "https://youtu.be/fnGtsbX9zms",
+            "hz": "960FPS"
+        }
+    ]
 }
