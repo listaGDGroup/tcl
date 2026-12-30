@@ -6,5 +6,12 @@
     "verifier": "OLIVEIRA [デルタ]",
     "verification": "https://medal.tv/games/geometry-dash/clips/1BZB8RRBjh0zVibyAnP?invite=cr-MSwzVlIsNDg2NzgzOTIz",
     "percentToQualify": "100",
-    "records": []
+    "records": [
+        {
+            "user": "ItzTrom",
+            "percent": 100,
+            "link": "https://youtu.be/gFPOH2Bq_BI",
+            "hz": "60FPS"
+        }
+    ]
 }
