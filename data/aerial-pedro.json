@@ -6,5 +6,12 @@
     "verifier": "ItzTrom",
     "verification": "https://youtu.be/R6K86AQ38kI",
     "percentToQualify": "100",
-    "records": []
+    "records": [
+        {
+            "user": "Trozu",
+            "percent": 100,
+            "link": "https://youtu.be/Ayski8Vj1ss",
+            "hz": "CBF"
+        }
+    ]
 }
